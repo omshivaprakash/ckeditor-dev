@@ -19,7 +19,7 @@
 		"grunt-jsduck": "^1.0.1",
 		"grunt-githooks": "^0.6.0",
 		"less": "^2.5.0",
-		"shelljs": "^0.7.6",
+		"shelljs": "^0.10.0",
 		"cksource-samples-framework": "^1.0.1"
 	},
 	"scripts": {
